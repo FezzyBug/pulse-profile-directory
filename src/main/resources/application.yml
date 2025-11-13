@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: pulse-profile-directory
+  cache:
+    type: simple
+server:
+  port: 8082
+logging:
+  level:
+    root: INFO
+    io.hookline.pulse: INFO
